@@ -1,0 +1,4 @@
+import * as React from "react";
+import type { SVGProps } from "react";
+const Component = (props: SVGProps<SVGSVGElement>) => <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 7.333 11" {...props}><defs><clipPath xmlns="http://www.w3.org/2000/svg" id="prefix__a"><path fill="#fff" d="M0 0h7.333v11H0z" /></clipPath></defs><g xmlns="http://www.w3.org/2000/svg" clipPath="url(#prefix__a)"><path fill="#0ACF83" d="M1.833 11c1.012 0 1.834-.82 1.834-1.83V7.33H1.833a1.834 1.834 0 0 0 0 3.67" /><path fill="#A259FF" d="M0 5.5c0-1.01.821-1.83 1.833-1.83h1.834v3.66H1.833A1.83 1.83 0 0 1 0 5.5" /><path fill="#F24E1E" d="M0 1.83C0 .82.821 0 1.833 0h1.834v3.67H1.833A1.834 1.834 0 0 1 0 1.83" /><path fill="#FF7262" d="M3.667 0H5.5a1.834 1.834 0 0 1 0 3.67H3.667z" /><path fill="#1ABCFE" d="M7.333 5.5a1.832 1.832 0 0 1-3.666 0 1.832 1.832 0 0 1 3.666 0" /></g></svg>;
+export default Component;
