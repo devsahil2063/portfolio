@@ -1,7 +1,7 @@
 import { styled } from '@mui/material/styles';
 import { Paper } from '@mui/material';
 
-export const ProjectCard = styled(Paper)(({ theme }) => ({
+export const ProjectCard = styled(Paper)(() => ({
   backgroundColor: '#ffffff',
   borderRadius: '8px',
   padding: '16px',

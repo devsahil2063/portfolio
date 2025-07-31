@@ -1,7 +1,7 @@
 import { styled } from '@mui/material/styles';
 import { Button } from '@mui/material';
 
-export const NavButton = styled(Button)(({ theme }) => ({
+export const NavButton = styled(Button)(() => ({
   backgroundColor: '#ffffff',
   color: '#000000',
   borderRadius: '9px',
@@ -15,7 +15,7 @@ export const NavButton = styled(Button)(({ theme }) => ({
   }
 }));
 
-export const ContactButton = styled(Button)(({ theme }) => ({
+export const ContactButton = styled(Button)(() => ({
   backgroundColor: 'transparent',
   color: '#ffffff',
   border: '1px solid #333333',

@@ -1,7 +1,7 @@
 import { styled } from '@mui/material/styles';
 import { Chip } from '@mui/material';
 
-export const TechTag = styled(Chip)(({ theme }) => ({
+export const TechTag = styled(Chip)(() => ({
   backgroundColor: 'transparent',
   border: '1px solid #333333',
   borderRadius: '4px',
