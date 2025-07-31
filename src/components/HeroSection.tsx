@@ -2,7 +2,7 @@ import React from 'react';
 import { Stack, Typography, Box } from '@mui/material';
 import { ContactButton } from './styled/NavButton';
 
-const HeroSection: React.FC = () => {
+const HeroSection: React.FC = () => { 
   return (
     <Stack
       alignItems="center"

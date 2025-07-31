@@ -1,5 +1,5 @@
 import React from 'react';
-import { Stack, Typography, Box } from '@mui/material';
+import { Stack, Typography } from '@mui/material';
 import { GradientText } from './styled/GradientText';
 
 const AboutSection: React.FC = () => {
